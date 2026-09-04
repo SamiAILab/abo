@@ -24,7 +24,7 @@
 
 ## Docker & CI
 - Docker image builds off `nvidia/cuda:12.9.1-cudnn-devel-ubuntu24.04`, installs PyTorch with CUDA 12.9 wheels first, then the remaining requirements, then pre-downloads models. Keep this ordering to leverage layer caching.
-- The workflow [workflows/docker-publish.yml](workflows/docker-publish.yml) runs on pushes to `main`, frees disk space, logs into GHCR with `CR_PAT`, and tags `ghcr.io/<owner>/transkripsjon-samisk-norsk:latest`. Update secrets/registry references there when changing release targets.
+- The workflow [workflows/docker-publish.yml](workflows/docker-publish.yml) runs on pushes to `main`, frees disk space, logs into GHCR with `CR_PAT`, and tags `ghcr.io/<owner>/abo:latest`. Update secrets/registry references there when changing release targets.
 
 ## Conventions & Tips
 - Stick to ASCII in source files unless the file already contains Norwegian text (the repo mixes both, but backend code comments are already Norwegian).

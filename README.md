@@ -126,7 +126,7 @@ docker run --gpus all -p 5000:5000 abo
 - Click **«Start recording»** and allow microphone access in the browser.
 - Speak Northern Sámi. The transcribed Northern Sámi text appears in the left box, and the translation follows shortly after in the right box.
 - Select **target language** from the dropdown menu (visible when “Translation” or “Both” is selected).
-- Use the buttons **«Transcription»**, **«Translation»** og **«Both»** to choose which text boxes are displayed.
+- Use the buttons **«Transcription»**, **«Translation»** and **«Both»** to choose which text boxes are displayed.
 - Click **«Stop recording»** to finish.
 
 ---
