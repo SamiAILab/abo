@@ -38,7 +38,7 @@ You can easily run the project using the prebuilt Docker image from GitHub Conta
 **Command:**
 
 ```bash
-docker run --gpus all -p 5000:5000 ghcr.io/SamiAILab/transkripsjon-samisk-norsk:latest
+docker run --gpus all -p 5000:5000 ghcr.io/SamiAILab/abo:latest
 ```
 
 - `--gpus all`: Gives the Docker container access to all NVIDIA GPUs
@@ -54,8 +54,8 @@ When the container is running, open [http://localhost:5000](http://localhost:500
 #### a. Clone the repository
 
 ```bash
-git clone https://github.com/SamiAILab/transkripsjon-samisk-norsk.git
-cd transkripsjon-samisk-norsk
+git clone https://github.com/SamiAILab/abo.git
+cd abo
 ```
 
 #### b. Build the Docker image
@@ -63,13 +63,13 @@ cd transkripsjon-samisk-norsk
 The image is configured for NVIDIA GPUs and includes PyTorch with CUDA support.
 
 ```bash
-docker build -t transkripsjon-samisk-norsk .
+docker build -t abo .
 ```
 
 #### c. Run the image with GPU access
 
 ```bash
-docker run --gpus all -p 5000:5000 transkripsjon-samisk-norsk
+docker run --gpus all -p 5000:5000 abo
 ```
 
 ---
