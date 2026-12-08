@@ -180,7 +180,13 @@
         let mediaRecorder;
         let socket;
         const CHUNK_TIMESLICE_MS = 500;
-        const TARTUNLP_API_URL = 'https://samiailab.samas.no/api/translation'; // Adjusted version of TartuNLP Tahetorn_9B model
+        // Select translation API based on deployment environment.
+        // Local access uses SSH port forwarding. 
+        const IS_LOCAL = ['localhost', '127.0.0.1'].includes(window.location.hostname);
+        // Public access uses the Apache reverse proxy.
+        const TARTUNLP_API_URL = IS_LOCAL
+            ? 'http://127.0.0.1:12100/'
+            : 'https://samiailab.samas.no/api/translation'; // Adjusted version of TartuNLP Tahetorn_9B model 
         const SOURCE_LANGUAGE = 'sme'; // wav2vec2 outputs Northern Sámi
 
         // Multilanguage UI support for public server
